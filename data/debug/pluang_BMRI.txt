@@ -51,10 +51,10 @@ Lot
 Bid
 Ask
 Lot
-20
-4.860
-3.630
-846
+114279
+4.130
+4.140
+16637
 *The data shown is obtained from the Indonesian Stock Exchange (IDX) and is authorized for display.
 Running Trade
 Pembaruan langsung setiap transaksi yang dieksekusi — harga, aksi, dan jumlah lot — untuk memantau tekanan beli dan jual secara real-time.
@@ -62,17 +62,77 @@ Time
 Harga
 Action
 Lot
-Data tidak tersedia
+15:49:59
+4.090 (-1%)
+Buy
+20
+15:49:58
+4.080 (-1,2%)
+Sell
+123
+15:49:58
+4.080 (-1,2%)
+Sell
+7
+15:49:58
+4.080 (-1,2%)
+Sell
+2
+15:49:58
+4.080 (-1,2%)
+Sell
+25
+15:49:58
+4.080 (-1,2%)
+Sell
+7
+15:49:58
+4.080 (-1,2%)
+Sell
+20
+15:49:58
+4.080 (-1,2%)
+Sell
+2
+15:49:58
+4.080 (-1,2%)
+Sell
+1
+15:49:58
+4.080 (-1,2%)
+Sell
+1
 Lihat selengkapnya
 Trade Book
 Chart
 Price
 Time
 Catatan real-time setiap transaksi beli dan jual yang dieksekusi — lengkap dengan harga, volume, dan waktu — untuk memantau aktivitas pasar secara langsung.
-No data available
+Volume
+08:58
+09:29
+09:54
+10:19
+10:43
+11:07
+11:30
+11:53
+13:47
+14:11
+14:34
+14:59
+15:24
+15:49
+16:15
+0
+300K
+600K
+900K
+1.2M
+BuySell
 Ringkasan Broker
 Ketahui broker yang sedang membeli atau menjual, beserta nilai transaksi, volume lot, dan harga rata-rata — untuk memahami pola perdagangan institusional dan sentimen pasar.
-26 Oct 2026–26 Oct 2026
+1 Dec 2026–1 Dec 2026
 Net
 BY
 B.VAL
@@ -116,84 +176,103 @@ Tempat
 Jakarta Selatan, secara elektronik melalui fasilitas Electronic General Meeting System KSEI (eASY.KSEI) dalam tautan htt
 Kabar
 Lihat selengkapnya
-23 Oct 2026 | 5:26 PM
+30 Nov 2026 | 1:54 PM
 
-Bank mandiri catat pertumbuhan laba 20,7 persen per september 2026
+Kolaborasi dengan shopee dan visa, bank mandiri hadirkan mandiri shopee platinum card
 
-23 Oct 2026 | 8:12 AM
+30 Nov 2026 | 10:07 AM
 
-Bmri konsisten berikan nilai tambah lewat dividen dan buyback
+Bank mandiri salurkan kur ke lebih dari 193.000 pelaku usaha baru
 
-23 Oct 2026 | 7:28 AM
+20 Nov 2026 | 9:29 AM
 
-Bank mandiri jaga kualitas pertumbuhan bisnis
+Hadirkan kemudahan transaksi dan promo, bank mandiri gandeng kawasan kuliner blok m
 
-22 Oct 2026 | 2:46 PM
+18 Nov 2026 | 1:58 PM
+
+Bank mandiri pindahkan 11 kantor cabang pembantu
+
+12 Nov 2026 | 4:17 PM
 
 Bank mandiri pindahkan 3 kantor cabang
 
-20 Oct 2026 | 2:34 PM
+12 Nov 2026 | 3:55 PM
 
-Bank mandiri perkuat fundamental bisnis dengan neraca yang tetap sehat
+Bank mandiri tawarkan properti hingga kendaraan di mandiri lelang 2026
 
-19 Oct 2026 | 10:04 AM
-
-Bank mandiri raih penghargaan cx100
-
+Banyak orang juga membeli
+DNET
+Indoritel Makmur Internasional Tbk.
++12,06%
+GGRM
+Gudang Garam Tbk.
++6,21%
+ADES
+Akasha Wira International Tbk
++2,66%
+ITMG
+Indo Tambangraya Megah Tbk
++1,71%
+KONI
+Perdana Bangun Pusaka Tbk
++24,92%
+BREN
+Barito Renewables Energy Tbk
++18,43%
 Harga Pasar Global ID
 IHSG
-5.439,26
-0,00%
+5.394,30
++1,05%
 IDX 30
-306,21
-+0,37%
+318,37
++0,76%
 ASX 200
-8.780,10
--0,17%
+8.970,50
++0,46%
 SSE
-3.672,61
--0,48%
+3.674,49
++1,89%
 HSI
-23.077,08
--0,07%
+22.902,43
++0,92%
 STI
-5.400,57
--0,40%
+4.988,56
+-0,13%
 Nikkei 225
-62.525,26
--0,27%
+60.070,75
++2,32%
 DAX 30
-25.190,50
-+0,23%
+25.373,68
+-0,27%
 FTSE 100
-10.690,36
--0,32%
+10.695,16
+-0,03%
 CAC 40
-7.782,82
--0,36%
+8.150,11
+-0,07%
 Powered By
 Saham Indonesia (oleh PT Sarana Santosa Sejati sebagai Mitra Pemasaran Perantara Pedagang Efek Level II yang bekerja sama dengan PT Pluang Maju Sekuritas sebagai Perusahaan Efek) berizin dan diawasi oleh OJK. Baca Syarat dan Ketentuan
 
 Semua investasi mengandung risiko dan kemungkinan kerugian nilai investasi. Kinerja pada masa lalu tidak mencerminkan kinerja di masa depan. Kinerja historikal, expected return, dan proyeksi probabilitas disediakan untuk tujuan informasi dan ilustrasi.
 Statistik Pasar
 Market Cap
-360,36 T
+371,45 T
 Volume
--
+299,07 jt
 Lot
--
+2,99 jt
 Turnover
--
+1,23 T
 Rata-Rata
--
+4.096,71
 Nilai
--
+1,23 T
 IEP
-3.900
+4.130
 IEV
-17,71 rb
+1,36 jt
 
-Pantau harga saham BMRI hari ini di Pluang, diperbarui secara real-time dengan grafik live dan data pasar. Bank Mandiri Persero Tbk (BMRI) memiliki kapitalisasi pasar sebesar 360,36 T. Indikator valuasi utama seperti IEP (Harga Keseimbangan Indikatif) sebesar 3.900 dan IEV (Volume Keseimbangan Indikatif) sebesar 17,71 rb lembar memberikan wawasan tambahan mengenai penemuan harga pra-pembukaan dan keseimbangan penawaran-permintaan. Statistik utama ini membantu investor menilai likuiditas, perilaku perdagangan, dan sentimen pasar terhadap BMRI di Bursa Efek Indonesia (BEI). Beli dan jual saham BMRI di Pluang dengan data pasar real-time — aman dan diawasi OJK.
+Pantau harga saham BMRI hari ini di Pluang, diperbarui secara real-time dengan grafik live dan data pasar. Bank Mandiri Persero Tbk (BMRI) memiliki kapitalisasi pasar sebesar 371,45 T, dengan total nilai perdagangan sebesar 1,23 T pada periode tersebut. Saham ini mencatat volume perdagangan sebesar 299,07 jt lembar (atau 2,99 jt lot, di mana 1 lot = 100 lembar), yang mencerminkan aktivitas pasarnya. Harga rata-rata perdagangan berada di 4.096,71, sementara total turnover mencapai 1,23 T, menunjukkan tingkat likuiditas. Indikator valuasi utama seperti IEP (Harga Keseimbangan Indikatif) sebesar 4.130 dan IEV (Volume Keseimbangan Indikatif) sebesar 1,36 jt lembar memberikan wawasan tambahan mengenai penemuan harga pra-pembukaan dan keseimbangan penawaran-permintaan. Statistik utama ini membantu investor menilai likuiditas, perilaku perdagangan, dan sentimen pasar terhadap BMRI di Bursa Efek Indonesia (BEI). Beli dan jual saham BMRI di Pluang dengan data pasar real-time — aman dan diawasi OJK.
 
 Download atau daftar untuk investasi di aset ini!
 Daftar
@@ -202,6 +281,4 @@ Trading dan Investasi dengan Super App Investasi #1
 
 Dapatkan harga Bank Mandiri Persero Tbk (BMRI) hari ini di Bursa Efek Indonesia, lihat nilai saham BMRI dalam Rupiah, pantau pergerakan harga BMRI, serta ikuti update tren pasar dan performa saham Bank Mandiri Persero Tbk secara real-time di Pluang.
 
-Lihat grafik saham Bank Mandiri Persero Tbk (BMRI) live, pantau tren harga BMRI, analisa performa harian Bank Mandiri Persero Tbk, ikuti perubahan harga historis, serta dapatkan insight pergerakan saham dan kondisi pasar Indonesia di Pluang.
-
-Ikuti berita saham Bank Mandiri Persero Tbk hari ini, harga BMRI terbaru dalam Rupiah, apakah saham Bank Mandiri Persero Tbk sedang naik atau turun, tren pasar BMRI, serta insight real-time untuk trading yang lebih informatif di Pluang.
+Lihat grafik saham Bank Mandiri Persero Tbk (BMRI) live, pantau tren harga BMRI, analisa performa harian Bank Mandiri Per
