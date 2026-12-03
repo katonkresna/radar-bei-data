@@ -1,4 +1,4 @@
-[19:02:25] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[19:02:25] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[19:02:25] idx.co.id: 0/16 saham (None), IHSG n/a (None)
-[19:05:13] ajaib: 16/16 harga, pluang: 16/16 harga
+[20:39:00] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[20:39:00] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[20:39:00] idx.co.id: 0/16 saham (None), IHSG n/a (None)
+[20:42:22] ajaib: 16/16 harga, pluang: 16/16 harga
