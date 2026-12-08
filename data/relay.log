@@ -1,21 +1,21 @@
-[04:33:49] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[04:33:49] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[04:33:49] idx.co.id: 0/16 saham (None), IHSG n/a (None)
-[04:36:32] ajaib: 16/16 harga, pluang: 16/16 harga
-[04:36:32] ajaib BMRI: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib BBCA: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib BBRI: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib BBNI: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib TLKM: stempel 2026-12-08T16:13:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib ASII: stempel 2026-12-08T16:12:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib AMRT: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib ISAT: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib INDF: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib SIDO: stempel 2026-12-08T16:13:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib AADI: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib ADRO: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib PTBA: stempel 2026-12-08T16:11:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib ANTM: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib MEDC: stempel 2026-12-08T16:10:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] ajaib BRMS: stempel 2026-12-08T16:14:00 bukan penutupan hari ini -> diabaikan
-[04:36:32] hasil gagal — latest.json lama (baik) dipertahankan
+[05:30:44] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[05:30:44] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[05:30:44] idx.co.id: 0/16 saham (None), IHSG n/a (None)
+[05:33:44] ajaib: 16/16 harga, pluang: 16/16 harga
+[05:33:44] ajaib BMRI: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib BBCA: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib BBRI: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib BBNI: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib TLKM: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib ASII: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib AMRT: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib ISAT: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib INDF: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib SIDO: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib AADI: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib ADRO: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib PTBA: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib ANTM: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib MEDC: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] ajaib BRMS: stempel 2026-12-09T05:30:00 bukan penutupan hari ini -> diabaikan
+[05:33:44] hasil gagal — latest.json lama (baik) dipertahankan
