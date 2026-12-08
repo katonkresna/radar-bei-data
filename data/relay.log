@@ -1,24 +1,21 @@
-[07:39:11] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[07:39:12] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[07:39:12] idx.co.id: 0/16 saham (None), IHSG n/a (None)
-[07:39:59] pluang BBNI: parse gagal
-[07:41:03] pluang AADI: parse gagal
-[07:41:43] pluang BRMS: parse gagal
-[07:41:43] ajaib: 16/16 harga, pluang: 13/16 harga
-[07:41:43] ajaib BMRI: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib BBCA: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib BBRI: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib BBNI: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib TLKM: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib ASII: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib AMRT: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib ISAT: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib INDF: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib SIDO: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib AADI: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib ADRO: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib PTBA: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib ANTM: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib MEDC: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] ajaib BRMS: stempel 2026-12-08T05:30:00 bukan penutupan hari ini -> diabaikan
-[07:41:43] hasil gagal — latest.json lama (baik) dipertahankan
+[15:37:58] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[15:37:59] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[15:37:59] idx.co.id: 0/16 saham (None), IHSG n/a (None)
+[15:41:29] ajaib: 16/16 harga, pluang: 16/16 harga
+[15:41:29] ajaib BMRI: stempel 2026-12-08T15:37:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib BBCA: stempel 2026-12-08T15:38:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib BBRI: stempel 2026-12-08T15:38:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib BBNI: stempel 2026-12-08T15:38:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib TLKM: stempel 2026-12-08T15:38:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib ASII: stempel 2026-12-08T15:39:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib AMRT: stempel 2026-12-08T15:39:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib ISAT: stempel 2026-12-08T15:39:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib INDF: stempel 2026-12-08T15:39:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib SIDO: stempel 2026-12-08T15:39:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib AADI: stempel 2026-12-08T15:39:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib ADRO: stempel 2026-12-08T15:40:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib PTBA: stempel 2026-12-08T15:40:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib ANTM: stempel 2026-12-08T15:40:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib MEDC: stempel 2026-12-08T15:40:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] ajaib BRMS: stempel 2026-12-08T15:41:00 bukan penutupan hari ini -> diabaikan
+[15:41:29] hasil gagal — latest.json lama (baik) dipertahankan
