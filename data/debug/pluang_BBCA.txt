@@ -17,7 +17,7 @@ Saham
 BBCA
 Harga Saham Bank Central Asia Tbk (BBCA) Hari Ini
 Rp0
-+Rp0 (+0)%
++Rp0 (+0%)
 Open
 Rp0
 High
@@ -29,6 +29,7 @@ Rp0
 Ringkasan
 Keuangan
 Fundamental
+Kabar
 Aksi Korporasi
 Profil
 Bandingkan
@@ -51,10 +52,10 @@ Lot
 Bid
 Ask
 Lot
-3698
-6.025
-4.680
-9827
+0
+0
+0
+0
 *The data shown is obtained from the Indonesian Stock Exchange (IDX) and is authorized for display.
 Running Trade
 Pembaruan langsung setiap transaksi yang dieksekusi — harga, aksi, dan jumlah lot — untuk memantau tekanan beli dan jual secara real-time.
@@ -72,7 +73,7 @@ Catatan real-time setiap transaksi beli dan jual yang dieksekusi — lengkap den
 No data available
 Ringkasan Broker
 Ketahui broker yang sedang membeli atau menjual, beserta nilai transaksi, volume lot, dan harga rata-rata — untuk memahami pola perdagangan institusional dan sentimen pasar.
-26 Oct 2026–26 Oct 2026
+10 Dec 2026–10 Dec 2026
 Net
 BY
 B.VAL
@@ -88,6 +89,17 @@ Lihat semua kode broker
 Aksi Korporasi
 Lihat selengkapnya
 Corporate actions are company events like dividends, stock splits, or mergers that directly affect shareholders and investment value.
+Akan Datang
+Dividen
+Rp35
+Cum Date:
+27 Nov '26
+Ex Date:
+30 Nov '26
+Rec Date:
+01 Dec '26
+Pay Date:
+16 Dec '26
 Riwayat Tindakan
 Dividen
 Rp25
@@ -119,70 +131,99 @@ Rec Date
 31 Mar '26
 Pay Date
 08 Apr '26
-Kabar
+Berita Terbaru
 Lihat selengkapnya
-26 Oct 2026 | 7:16 AM
+Konten ini dihasilkan oleh Aura AI
+Bursa AS ditutup bervariasi setelah The Fed menaikkan suku bunga 25 basis poin dan mengisyaratkan kenaikan lagi pada 2027.
 
-Bca ajak agen perjalanan internasional kunjungi desa wisata binaan
+Bursa AS ditutup bervariasi pada Rabu setelah Federal Reserve menaikkan suku bunga acuannya 25 basis poin menjadi 4,00%–4,25%, kenaikan kedua tahun ini. Dow turun 0,01%, sedangkan S&P 500 naik 0,01% dan Nasdaq menguat 0,16%; imbal hasil Treasury 10 t...
 
-23 Oct 2026 | 2:07 PM
+Berita Pasar
+17 menit lalu
+·
+IDNFinancials
+·
+Netral
+MBMA menghentikan program obligasi dan sukuk Rp16 triliun, lalu berencana menerbitkan program baru untuk kebutuhan jangka panjang.
 
-Bca perluas pasar internasional untuk desa wisata binaan
+Merdeka Battery Materials (MBMA) menghentikan program penawaran umum berkelanjutan obligasi dan sukuk mudharabah senilai Rp16 triliun, serta berencana menerbitkan program baru yang lebih sesuai dengan kebutuhan pendanaan dan strategi keuangan jangka ...
 
-23 Oct 2026 | 11:24 AM
+Berita Pasar
+27 menit lalu
+·
+IDNFinancials
+·
+Netral
+IHSG dibayangi tekanan jual setelah The Fed menaikkan suku bunga; analis mencermati level support penting.
 
-Bakti bca gelar babak final teacher tech championship 2026 di jakarta
+IHSG turun 1,68% ke 5.262,6 pada Rabu (9/12), sementara investor asing mencatat jual bersih. The Fed menaikkan suku bunga acuan 25 basis poin menjadi 4–4,25% dan memproyeksikan kenaikan tambahan hingga dua kali pada 2027. Analis BRI Danareksa menyebu...
 
-23 Oct 2026 | 9:31 AM
-
-Perluas akses pasar global, bca ajak agen dan operator perjalanan internasional
-
-22 Oct 2026 | 3:09 PM
-
-Bca hadirkan dukungan bagi pelaku umkm naik kelas
-
-22 Oct 2026 | 6:58 AM
-
-Bca perpanjang periode buyback saham hingga 23 oktober 2026
-
+Berita Pasar
+47 menit lalu
+·
+IDNFinancials
+·
+Bearish
+Ikuti berita terkini dengan Aura AI
+Dapatkan rangkuman berita aset ini dari Aura AI dalam hitungan detik.
+Lihat selengkapnya
+Banyak orang juga membeli
+ADES
+Akasha Wira International Tbk
+-
+BIKE
+Sepeda Bersama Indonesia Tbk
+-
+UNTR
+United Tractors Tbk.
+-
+BINA
+Bank Ina Perdana Tbk
+-
+STTP
+Siantar Top Tbk.
+-
+TALF
+Tunas Alfin Tbk.
+-
 Harga Pasar Global ID
 IHSG
-5.439,26
+5.262,60
 0,00%
 IDX 30
-306,21
-+0,37%
+311,19
+-1,62%
 ASX 200
-8.780,10
--0,17%
-SSE
-3.672,61
--0,48%
-HSI
-23.077,08
--0,07%
-STI
-5.400,57
--0,40%
-Nikkei 225
-62.525,26
--0,27%
-DAX 30
-25.190,50
+9.105,30
 +0,23%
+SSE
+3.635,07
+-0,12%
+HSI
+22.383,00
+-0,27%
+STI
+4.914,79
++0,18%
+Nikkei 225
+59.689,43
++0,56%
+DAX 30
+25.975,26
++0,84%
 FTSE 100
-10.690,36
--0,32%
+10.978,17
++0,24%
 CAC 40
-7.782,82
--0,36%
+8.375,78
++0,79%
 Powered By
 Saham Indonesia (oleh PT Sarana Santosa Sejati sebagai Mitra Pemasaran Perantara Pedagang Efek Level II yang bekerja sama dengan PT Pluang Maju Sekuritas sebagai Perusahaan Efek) berizin dan diawasi oleh OJK. Baca Syarat dan Ketentuan
 
 Semua investasi mengandung risiko dan kemungkinan kerugian nilai investasi. Kinerja pada masa lalu tidak mencerminkan kinerja di masa depan. Kinerja historikal, expected return, dan proyeksi probabilitas disediakan untuk tujuan informasi dan ilustrasi.
 Statistik Pasar
 Market Cap
-613,26 T
+717 T
 Volume
 -
 Lot
@@ -194,11 +235,11 @@ Rata-Rata
 Nilai
 -
 IEP
-5.050
+-
 IEV
-27,43 rb
+-
 
-Pantau harga saham BBCA hari ini di Pluang, diperbarui secara real-time dengan grafik live dan data pasar. Bank Central Asia Tbk (BBCA) memiliki kapitalisasi pasar sebesar 613,26 T. Indikator valuasi utama seperti IEP (Harga Keseimbangan Indikatif) sebesar 5.050 dan IEV (Volume Keseimbangan Indikatif) sebesar 27,43 rb lembar memberikan wawasan tambahan mengenai penemuan harga pra-pembukaan dan keseimbangan penawaran-permintaan. Statistik utama ini membantu investor menilai likuiditas, perilaku perdagangan, dan sentimen pasar terhadap BBCA di Bursa Efek Indonesia (BEI). Beli dan jual saham BBCA di Pluang dengan data pasar real-time — aman dan diawasi OJK.
+Pantau harga saham BBCA hari ini di Pluang, diperbarui secara real-time dengan grafik live dan data pasar. Bank Central Asia Tbk (BBCA) memiliki kapitalisasi pasar sebesar 717 T. Statistik utama ini membantu investor menilai likuiditas, perilaku perdagangan, dan sentimen pasar terhadap BBCA di Bursa Efek Indonesia (BEI). Beli dan jual saham BBCA di Pluang dengan data pasar real-time — aman dan diawasi OJK.
 
 Download atau daftar untuk investasi di aset ini!
 Daftar
@@ -209,4 +250,4 @@ Dapatkan harga Bank Central Asia Tbk (BBCA) hari ini di Bursa Efek Indonesia, li
 
 Lihat grafik saham Bank Central Asia Tbk (BBCA) live, pantau tren harga BBCA, analisa performa harian Bank Central Asia Tbk, ikuti perubahan harga historis, serta dapatkan insight pergerakan saham dan kondisi pasar Indonesia di Pluang.
 
-Ikuti berita saham Bank Central Asia Tbk hari ini, harga BBCA terbaru dalam Rupiah, apakah saham Bank Central Asia Tbk sedang naik atau turun, tren pasar BBCA, serta insight real-time untuk trading yang lebih informatif di Pluang.
+Ikuti berita saham Bank Central Asia Tbk hari ini, harga BBCA terbaru dalam Rupiah, ap

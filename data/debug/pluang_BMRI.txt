@@ -17,7 +17,7 @@ Saham
 BMRI
 Harga Saham Bank Mandiri Persero Tbk (BMRI) Hari Ini
 Rp0
-+Rp0 (+0)%
++Rp0 (+0%)
 Open
 Rp0
 High
@@ -29,6 +29,7 @@ Rp0
 Ringkasan
 Keuangan
 Fundamental
+Kabar
 Aksi Korporasi
 Profil
 Bandingkan
@@ -51,10 +52,10 @@ Lot
 Bid
 Ask
 Lot
-114279
-4.130
-4.140
-16637
+0
+0
+0
+0
 *The data shown is obtained from the Indonesian Stock Exchange (IDX) and is authorized for display.
 Running Trade
 Pembaruan langsung setiap transaksi yang dieksekusi — harga, aksi, dan jumlah lot — untuk memantau tekanan beli dan jual secara real-time.
@@ -62,77 +63,17 @@ Time
 Harga
 Action
 Lot
-15:49:59
-4.090 (-1%)
-Buy
-20
-15:49:58
-4.080 (-1,2%)
-Sell
-123
-15:49:58
-4.080 (-1,2%)
-Sell
-7
-15:49:58
-4.080 (-1,2%)
-Sell
-2
-15:49:58
-4.080 (-1,2%)
-Sell
-25
-15:49:58
-4.080 (-1,2%)
-Sell
-7
-15:49:58
-4.080 (-1,2%)
-Sell
-20
-15:49:58
-4.080 (-1,2%)
-Sell
-2
-15:49:58
-4.080 (-1,2%)
-Sell
-1
-15:49:58
-4.080 (-1,2%)
-Sell
-1
+Data tidak tersedia
 Lihat selengkapnya
 Trade Book
 Chart
 Price
 Time
 Catatan real-time setiap transaksi beli dan jual yang dieksekusi — lengkap dengan harga, volume, dan waktu — untuk memantau aktivitas pasar secara langsung.
-Volume
-08:58
-09:29
-09:54
-10:19
-10:43
-11:07
-11:30
-11:53
-13:47
-14:11
-14:34
-14:59
-15:24
-15:49
-16:15
-0
-300K
-600K
-900K
-1.2M
-BuySell
+No data available
 Ringkasan Broker
 Ketahui broker yang sedang membeli atau menjual, beserta nilai transaksi, volume lot, dan harga rata-rata — untuk memahami pola perdagangan institusional dan sentimen pasar.
-1 Dec 2026–1 Dec 2026
+10 Dec 2026–10 Dec 2026
 Net
 BY
 B.VAL
@@ -174,105 +115,115 @@ Waktu dan Tanggal
 29 Apr '26, 14:00 WIB
 Tempat
 Jakarta Selatan, secara elektronik melalui fasilitas Electronic General Meeting System KSEI (eASY.KSEI) dalam tautan htt
-Kabar
+Berita Terbaru
 Lihat selengkapnya
-30 Nov 2026 | 1:54 PM
+Konten ini dihasilkan oleh Aura AI
+Bursa AS ditutup bervariasi setelah The Fed menaikkan suku bunga 25 basis poin dan mengisyaratkan kenaikan lagi pada 2027.
 
-Kolaborasi dengan shopee dan visa, bank mandiri hadirkan mandiri shopee platinum card
+Bursa AS ditutup bervariasi pada Rabu setelah Federal Reserve menaikkan suku bunga acuannya 25 basis poin menjadi 4,00%–4,25%, kenaikan kedua tahun ini. Dow turun 0,01%, sedangkan S&P 500 naik 0,01% dan Nasdaq menguat 0,16%; imbal hasil Treasury 10 t...
 
-30 Nov 2026 | 10:07 AM
+Berita Pasar
+17 menit lalu
+·
+IDNFinancials
+·
+Netral
+MBMA menghentikan program obligasi dan sukuk Rp16 triliun, lalu berencana menerbitkan program baru untuk kebutuhan jangka panjang.
 
-Bank mandiri salurkan kur ke lebih dari 193.000 pelaku usaha baru
+Merdeka Battery Materials (MBMA) menghentikan program penawaran umum berkelanjutan obligasi dan sukuk mudharabah senilai Rp16 triliun, serta berencana menerbitkan program baru yang lebih sesuai dengan kebutuhan pendanaan dan strategi keuangan jangka ...
 
-20 Nov 2026 | 9:29 AM
+Berita Pasar
+27 menit lalu
+·
+IDNFinancials
+·
+Netral
+IHSG dibayangi tekanan jual setelah The Fed menaikkan suku bunga; analis mencermati level support penting.
 
-Hadirkan kemudahan transaksi dan promo, bank mandiri gandeng kawasan kuliner blok m
+IHSG turun 1,68% ke 5.262,6 pada Rabu (9/12), sementara investor asing mencatat jual bersih. The Fed menaikkan suku bunga acuan 25 basis poin menjadi 4–4,25% dan memproyeksikan kenaikan tambahan hingga dua kali pada 2027. Analis BRI Danareksa menyebu...
 
-18 Nov 2026 | 1:58 PM
-
-Bank mandiri pindahkan 11 kantor cabang pembantu
-
-12 Nov 2026 | 4:17 PM
-
-Bank mandiri pindahkan 3 kantor cabang
-
-12 Nov 2026 | 3:55 PM
-
-Bank mandiri tawarkan properti hingga kendaraan di mandiri lelang 2026
-
+Berita Pasar
+47 menit lalu
+·
+IDNFinancials
+·
+Bearish
+Ikuti berita terkini dengan Aura AI
+Dapatkan rangkuman berita aset ini dari Aura AI dalam hitungan detik.
+Lihat selengkapnya
 Banyak orang juga membeli
-DNET
-Indoritel Makmur Internasional Tbk.
-+12,06%
-GGRM
-Gudang Garam Tbk.
-+6,21%
 ADES
 Akasha Wira International Tbk
-+2,66%
-ITMG
-Indo Tambangraya Megah Tbk
-+1,71%
-KONI
-Perdana Bangun Pusaka Tbk
-+24,92%
-BREN
-Barito Renewables Energy Tbk
-+18,43%
+-
+BIKE
+Sepeda Bersama Indonesia Tbk
+-
+UNTR
+United Tractors Tbk.
+-
+BINA
+Bank Ina Perdana Tbk
+-
+STTP
+Siantar Top Tbk.
+-
+TALF
+Tunas Alfin Tbk.
+-
 Harga Pasar Global ID
 IHSG
-5.394,30
-+1,05%
+5.262,60
+0,00%
 IDX 30
-318,37
-+0,76%
+311,19
+-1,62%
 ASX 200
-8.970,50
-+0,46%
+9.105,30
++0,23%
 SSE
-3.674,49
-+1,89%
+3.635,07
+-0,12%
 HSI
-22.902,43
-+0,92%
-STI
-4.988,56
--0,13%
-Nikkei 225
-60.070,75
-+2,32%
-DAX 30
-25.373,68
+22.383,00
 -0,27%
+STI
+4.914,79
++0,18%
+Nikkei 225
+59.689,43
++0,56%
+DAX 30
+25.975,26
++0,84%
 FTSE 100
-10.695,16
--0,03%
+10.978,17
++0,24%
 CAC 40
-8.150,11
--0,07%
+8.375,78
++0,79%
 Powered By
 Saham Indonesia (oleh PT Sarana Santosa Sejati sebagai Mitra Pemasaran Perantara Pedagang Efek Level II yang bekerja sama dengan PT Pluang Maju Sekuritas sebagai Perusahaan Efek) berizin dan diawasi oleh OJK. Baca Syarat dan Ketentuan
 
 Semua investasi mengandung risiko dan kemungkinan kerugian nilai investasi. Kinerja pada masa lalu tidak mencerminkan kinerja di masa depan. Kinerja historikal, expected return, dan proyeksi probabilitas disediakan untuk tujuan informasi dan ilustrasi.
 Statistik Pasar
 Market Cap
-371,45 T
+363,13 T
 Volume
-299,07 jt
+-
 Lot
-2,99 jt
+-
 Turnover
-1,23 T
+-
 Rata-Rata
-4.096,71
+-
 Nilai
-1,23 T
+-
 IEP
-4.130
+-
 IEV
-1,36 jt
+-
 
-Pantau harga saham BMRI hari ini di Pluang, diperbarui secara real-time dengan grafik live dan data pasar. Bank Mandiri Persero Tbk (BMRI) memiliki kapitalisasi pasar sebesar 371,45 T, dengan total nilai perdagangan sebesar 1,23 T pada periode tersebut. Saham ini mencatat volume perdagangan sebesar 299,07 jt lembar (atau 2,99 jt lot, di mana 1 lot = 100 lembar), yang mencerminkan aktivitas pasarnya. Harga rata-rata perdagangan berada di 4.096,71, sementara total turnover mencapai 1,23 T, menunjukkan tingkat likuiditas. Indikator valuasi utama seperti IEP (Harga Keseimbangan Indikatif) sebesar 4.130 dan IEV (Volume Keseimbangan Indikatif) sebesar 1,36 jt lembar memberikan wawasan tambahan mengenai penemuan harga pra-pembukaan dan keseimbangan penawaran-permintaan. Statistik utama ini membantu investor menilai likuiditas, perilaku perdagangan, dan sentimen pasar terhadap BMRI di Bursa Efek Indonesia (BEI). Beli dan jual saham BMRI di Pluang dengan data pasar real-time — aman dan diawasi OJK.
+Pantau harga saham BMRI hari ini di Pluang, diperbarui secara real-time dengan grafik live dan data pasar. Bank Mandiri Persero Tbk (BMRI) memiliki kapitalisasi pasar sebesar 363,13 T. Statistik utama ini membantu investor menilai likuiditas, perilaku perdagangan, dan sentimen pasar terhadap BMRI di Bursa Efek Indonesia (BEI). Beli dan jual saham BMRI di Pluang dengan data pasar real-time — aman dan diawasi OJK.
 
 Download atau daftar untuk investasi di aset ini!
 Daftar
@@ -281,4 +232,6 @@ Trading dan Investasi dengan Super App Investasi #1
 
 Dapatkan harga Bank Mandiri Persero Tbk (BMRI) hari ini di Bursa Efek Indonesia, lihat nilai saham BMRI dalam Rupiah, pantau pergerakan harga BMRI, serta ikuti update tren pasar dan performa saham Bank Mandiri Persero Tbk secara real-time di Pluang.
 
-Lihat grafik saham Bank Mandiri Persero Tbk (BMRI) live, pantau tren harga BMRI, analisa performa harian Bank Mandiri Per
+Lihat grafik saham Bank Mandiri Persero Tbk (BMRI) live, pantau tren harga BMRI, analisa performa harian Bank Mandiri Persero Tbk, ikuti perubahan harga historis, serta dapatkan insight pergerakan saham dan kondisi pasar Indonesia di Pluang.
+
+Ikuti berita saham Bank Mandiri Persero Tbk hari ini, harg
