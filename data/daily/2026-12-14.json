@@ -1,0 +1,273 @@
+{
+ "generated_at": "2026-12-14T18:00:57+07:00",
+ "trade_date": "2026-12-14",
+ "status": "ok",
+ "prices": {
+  "BMRI": {
+   "close": 3790.0,
+   "prev": 3780.0,
+   "chg_pct": 0.26,
+   "hi52": 5375.0,
+   "lo52": 3200.0,
+   "volume_txt": "89.24M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "BBCA": {
+   "close": 5800.0,
+   "prev": 5900.0,
+   "chg_pct": -1.69,
+   "hi52": 8375.0,
+   "lo52": 4740.0,
+   "volume_txt": "87.83M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "BBRI": {
+   "close": 2890.0,
+   "prev": 2900.0,
+   "chg_pct": -0.34,
+   "hi52": 3980.0,
+   "lo52": 2460.0,
+   "volume_txt": "168.57M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "BBNI": {
+   "close": 3380.0,
+   "prev": 3400.0,
+   "chg_pct": -0.59,
+   "hi52": 4730.0,
+   "lo52": 2830.0,
+   "volume_txt": "18.73M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "TLKM": {
+   "close": 2150.0,
+   "prev": 2090.0,
+   "chg_pct": 2.87,
+   "hi52": 3990.0,
+   "lo52": 1770.0,
+   "volume_txt": "164.68M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "ASII": {
+   "close": 5550.0,
+   "prev": 5525.0,
+   "chg_pct": 0.45,
+   "hi52": 7475.0,
+   "lo52": 3920.0,
+   "volume_txt": "33.57M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "AMRT": {
+   "close": 1050.0,
+   "prev": 1040.0,
+   "chg_pct": 0.96,
+   "hi52": 2020.0,
+   "lo52": 845.0,
+   "volume_txt": "8.21M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "ISAT": {
+   "close": 1435.0,
+   "prev": 1425.0,
+   "chg_pct": 0.7,
+   "hi52": 2850.0,
+   "lo52": 1280.0,
+   "volume_txt": "16.85M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:13:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "INDF": {
+   "close": 7550.0,
+   "prev": 7550.0,
+   "chg_pct": 0.0,
+   "hi52": 7650.0,
+   "lo52": 5850.0,
+   "volume_txt": "1.99M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:00:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "SIDO": {
+   "close": 344.0,
+   "prev": 344.0,
+   "chg_pct": 0.0,
+   "hi52": 555.0,
+   "lo52": 302.0,
+   "volume_txt": "9.98M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:07:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "AADI": {
+   "close": 9075.0,
+   "prev": 9125.0,
+   "chg_pct": -0.55,
+   "hi52": 12925.0,
+   "lo52": 6750.0,
+   "volume_txt": "8.69M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "ADRO": {
+   "close": 2320.0,
+   "prev": 2360.0,
+   "chg_pct": -1.69,
+   "hi52": 2860.0,
+   "lo52": 1775.0,
+   "volume_txt": "40.08M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "PTBA": {
+   "close": 2970.0,
+   "prev": 3010.0,
+   "chg_pct": -1.33,
+   "hi52": 3490.0,
+   "lo52": 2220.0,
+   "volume_txt": "9.13M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "ANTM": {
+   "close": 2620.0,
+   "prev": 2710.0,
+   "chg_pct": -3.32,
+   "hi52": 4970.0,
+   "lo52": 2330.0,
+   "volume_txt": "54.46M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "MEDC": {
+   "close": 1155.0,
+   "prev": 1185.0,
+   "chg_pct": -2.53,
+   "hi52": 2000.0,
+   "lo52": 1005.0,
+   "volume_txt": "45.51M",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:11:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  },
+  "BRMS": {
+   "close": 252.0,
+   "prev": 268.0,
+   "chg_pct": -5.97,
+   "hi52": 1385.0,
+   "lo52": 250.0,
+   "volume_txt": "1.1B",
+   "date": "2026-12-14",
+   "as_of": "2026-12-14T16:14:00",
+   "source": "ajaib.co.id",
+   "confirmed_by": [
+    "ajaib",
+    "pluang"
+   ],
+   "status": "confirmed_2"
+  }
+ },
+ "ihsg": null,
+ "notes": [
+  "16/16 harga; 16 terkonfirmasi 2+ sumber; trade_date=2026-12-14"
+ ],
+ "log": [
+  "[18:00:59] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm'",
+  "[18:00:59] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm'",
+  "[18:00:59] idx.co.id: 0/16 saham (None), IHSG n/a (None)",
+  "[18:03:51] ajaib: 16/16 harga, pluang: 16/16 harga"
+ ]
+}
