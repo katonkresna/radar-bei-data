@@ -1,4 +1,21 @@
-[23:02:04] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[23:02:04] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[23:02:04] idx.co.id: 0/16 saham (None), IHSG n/a (None)
-[23:04:26] ajaib: 16/16 harga, pluang: 16/16 harga
+[00:16:10] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[00:16:11] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[00:16:11] idx.co.id: 0/16 saham (None), IHSG n/a (None)
+[00:19:06] ajaib: 16/16 harga, pluang: 16/16 harga
+[00:19:06] ajaib BMRI: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib BBCA: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib BBRI: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib BBNI: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib TLKM: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib ASII: stempel 2026-12-17T16:08:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib AMRT: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib ISAT: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib INDF: stempel 2026-12-17T16:07:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib SIDO: stempel 2026-12-17T16:12:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib AADI: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib ADRO: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib PTBA: stempel 2026-12-17T16:11:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib ANTM: stempel 2026-12-17T16:13:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib MEDC: stempel 2026-12-17T16:12:00 bukan penutupan hari ini -> diabaikan
+[00:19:06] ajaib BRMS: stempel 2026-12-17T16:14:00 bukan penutupan hari ini -> diabaikan
+[00:19:07] hasil gagal — latest.json lama (baik) dipertahankan
