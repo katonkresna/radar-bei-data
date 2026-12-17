@@ -1,21 +1,4 @@
-[10:33:56] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[10:33:56] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
-[10:33:56] idx.co.id: 0/16 saham (None), IHSG n/a (None)
-[10:36:52] ajaib: 16/16 harga, pluang: 16/16 harga
-[10:36:52] ajaib BMRI: stempel 2026-12-17T10:33:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib BBCA: stempel 2026-12-17T10:34:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib BBRI: stempel 2026-12-17T10:34:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib BBNI: stempel 2026-12-17T10:34:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib TLKM: stempel 2026-12-17T10:34:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib ASII: stempel 2026-12-17T10:34:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib AMRT: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib ISAT: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib INDF: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib SIDO: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib AADI: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib ADRO: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib PTBA: stempel 2026-12-17T10:35:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib ANTM: stempel 2026-12-17T10:36:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib MEDC: stempel 2026-12-17T10:36:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] ajaib BRMS: stempel 2026-12-17T10:36:00 bukan penutupan hari ini -> diabaikan
-[10:36:52] hasil gagal — latest.json lama (baik) dipertahankan
+[23:02:04] idx-stock requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[23:02:04] idx-index requests: HTTP 403 ct=text/html; charset=UTF-8 body[:120]='<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/htm'
+[23:02:04] idx.co.id: 0/16 saham (None), IHSG n/a (None)
+[23:04:26] ajaib: 16/16 harga, pluang: 16/16 harga
